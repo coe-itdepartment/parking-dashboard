@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-23T20:45:22.742301",
+  "last_updated": "2026-12-23T21:00:23.226445",
   "locations": {
     "17f365e4-0fb2-41b0-b246-be6484f11050": {
-      "actual_count": 219,
+      "actual_count": 216,
       "capacity": 454,
-      "available_spaces": 235
+      "available_spaces": 238
     },
     "dde34d17-dd89-4426-9ba3-ba18206c26a1": {
-      "actual_count": 156,
+      "actual_count": 152,
       "capacity": 338,
-      "available_spaces": 182
+      "available_spaces": 186
     }
   }
 }
